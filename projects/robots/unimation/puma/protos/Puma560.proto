@@ -266,7 +266,7 @@ PROTO Puma560 [
                   DEF Wrist1 HingeJoint {
                     jointParameters HingeJointParameters {
                       axis -1 0 0
-                      anchor 0.086 0.42 0
+                      anchor 0.086 0.4318 0
                     }
                     device [
                       RotationalMotor {
@@ -278,7 +278,7 @@ PROTO Puma560 [
                       }
                     ]
                     endPoint Solid {
-                      translation 0.086 0.42 0
+                      translation 0.086 0.4318 0
                       children [
                         DEF Writst2 HingeJoint {
                           jointParameters HingeJointParameters {
