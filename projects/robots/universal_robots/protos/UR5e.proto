@@ -110,7 +110,7 @@ PROTO UR5e [
       HingeJoint {
         jointParameters HingeJointParameters {
           axis 0 0 1
-          anchor 0 0 0.163
+          anchor 0 0 0.1625
         }
         device [
           RotationalMotor {
@@ -125,7 +125,7 @@ PROTO UR5e [
           }
         ]
         endPoint Solid {
-          translation 0 0 0.163
+          translation 0 0 0.1625
           children [
             Shape {
               appearance USE METAL_APPEARANCE
@@ -362,7 +362,7 @@ PROTO UR5e [
                         HingeJoint {
                           jointParameters HingeJointParameters {
                             axis 0 1 0
-                            anchor 0 0 0.392
+                            anchor 0 0 0.3922
                           }
                           device [
                             RotationalMotor {
@@ -377,7 +377,7 @@ PROTO UR5e [
                             }
                           ]
                           endPoint Solid {
-                            translation 0 0 0.392
+                            translation 0 0 0.3922
                             rotation 0 1 0 1.570796
                             children [
                               Shape {
@@ -421,7 +421,7 @@ PROTO UR5e [
                               HingeJoint {
                                 jointParameters HingeJointParameters {
                                   axis 0 0 1
-                                  anchor 0 0.127 0
+                                  anchor 0 0.1263 0
                                 }
                                 device [
                                   RotationalMotor {
@@ -436,7 +436,7 @@ PROTO UR5e [
                                   }
                                 ]
                                 endPoint Solid {
-                                  translation 0 0.127 0
+                                  translation 0 0.1263 0
                                   children [
                                     Shape {
                                       appearance USE METAL_APPEARANCE
@@ -479,7 +479,7 @@ PROTO UR5e [
                                     HingeJoint {
                                       jointParameters HingeJointParameters {
                                         axis 0 1 0
-                                        anchor 0 0 0.1
+                                        anchor 0 0 0.0997
                                       }
                                       device [
                                         RotationalMotor {
@@ -494,7 +494,7 @@ PROTO UR5e [
                                         }
                                       ]
                                       endPoint Solid {
-                                        translation 0 0 0.1
+                                        translation 0 0 0.0997
                                         children [
                                           Shape {
                                             appearance USE METAL_APPEARANCE
@@ -503,7 +503,7 @@ PROTO UR5e [
                                             }
                                           }
                                           Pose {
-                                            translation 0 0.1 0
+                                            translation 0 0.0996 0
                                             children IS toolSlot
                                           }
                                         ]

@@ -111,7 +111,7 @@ PROTO UR10e [
       HingeJoint {
         jointParameters HingeJointParameters {
           axis 0 0 1
-          anchor 0 0 0.181
+          anchor 0 0 0.1807
         }
         device [
           RotationalMotor {
@@ -126,7 +126,7 @@ PROTO UR10e [
           }
         ]
         endPoint Solid {
-          translation 0 0 0.181
+          translation 0 0 0.1807
           children [
             Shape {
               appearance DEF SCREW_APPEARANCE PBRAppearance {
@@ -281,7 +281,7 @@ PROTO UR10e [
                   HingeJoint {
                     jointParameters HingeJointParameters {
                       axis 0 1 0
-                      anchor 0 -0.137 0.613
+                      anchor 0 -0.137 0.6127
                     }
                     device [
                       RotationalMotor {
@@ -296,7 +296,7 @@ PROTO UR10e [
                       }
                     ]
                     endPoint Solid {
-                      translation 0 -0.137 0.613
+                      translation 0 -0.137 0.6127
                       children [
                         Shape {
                           appearance USE SCREW_APPEARANCE
@@ -363,7 +363,7 @@ PROTO UR10e [
                         HingeJoint {
                           jointParameters HingeJointParameters {
                             axis 0 1 0
-                            anchor 0 0 0.571
+                            anchor 0 0 0.57155
                           }
                           device [
                             RotationalMotor {
@@ -378,7 +378,7 @@ PROTO UR10e [
                             }
                           ]
                           endPoint Solid {
-                            translation 0 0 0.571
+                            translation 0 0 0.57155
                             rotation 0 1 0 1.570796
                             children [
                               Shape {
@@ -422,7 +422,7 @@ PROTO UR10e [
                               HingeJoint {
                                 jointParameters HingeJointParameters {
                                   axis 0 0 1
-                                  anchor 0 0.135 0
+                                  anchor 0 0.13515 0
                                 }
                                 device [
                                   RotationalMotor {
@@ -437,7 +437,7 @@ PROTO UR10e [
                                   }
                                 ]
                                 endPoint Solid {
-                                  translation 0 0.135 0
+                                  translation 0 0.13515 0
                                   children [
                                     Shape {
                                       appearance USE SCREW_APPEARANCE
@@ -480,7 +480,7 @@ PROTO UR10e [
                                     HingeJoint {
                                       jointParameters HingeJointParameters {
                                         axis 0 1 0
-                                        anchor 0 0 0.12
+                                        anchor 0 0 0.11985
                                       }
                                       device [
                                         RotationalMotor {
@@ -495,7 +495,7 @@ PROTO UR10e [
                                         }
                                       ]
                                       endPoint Solid {
-                                        translation 0 0 0.12
+                                        translation 0 0 0.11985
                                         children [
                                           Shape {
                                             appearance USE METAL_APPEARANCE
@@ -504,7 +504,7 @@ PROTO UR10e [
                                             }
                                           }
                                           Pose {
-                                            translation 0 0.12 0
+                                            translation 0 0.11655 0
                                             children IS toolSlot
                                           }
                                         ]
